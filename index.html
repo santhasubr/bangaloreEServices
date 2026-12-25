@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Citizen Services</title>
+    <!-- Bootstrap 4 -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body class="bg-success-light">
+    <div id="header"></div>
+    <div id="container"></div>
+    <div id="footer"></div>
+    <script>
+      async function loadHTML() {
+        try {
+          const files = [
+            { id: "header", path: "./Header" },
+            { id: "container", path: "./Container" },
+            { id: "footer", path: "./Footer" },
+          ];
+
+          for (const file of files) {
+            const response = await fetch(file.path);
+
+            if (!response.ok) {
+              throw new Error("Unable to load" + file.path);
+            }
+
+            const data = await response.text();
+
+            document.getElementById(file.id).innerHTML = data;
+          }
+        } catch (error) {
+          console.error("Error loading HTML:", error);
+        }
+      }
+
+      loadHTML();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,76 @@
+.bg-success-light {
+    background-color: #dff0d8 !important;
+}
+
+body {
+     background-color: #dff0d8 !important;
+  }
+  
+.card {
+  border-radius: 16px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.ribbon-card {
+  border-radius: 16px;
+  overflow: visible;
+  margin-top: 14px;
+}
+
+.ribbon-header {
+  position: relative;
+  margin: 0 -12px;
+  padding: 14px 18px;
+  border-radius: 10px;
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+  z-index: 2;
+}
+
+/* Folded ribbon corners tucked underneath */
+.ribbon-header::before,
+.ribbon-header::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  z-index: 1;
+}
+
+.ribbon-header::before {
+  left: 0;
+  border-width: 8px 0 0 12px;
+  border-color: var(--ribbon-fold, #1e7e34) transparent transparent transparent;
+}
+
+.ribbon-header::after {
+  right: 0;
+  border-width: 8px 12px 0 0;
+  border-color: var(--ribbon-fold, #1e7e34) transparent transparent transparent;
+}
+
+/* Color themes matching the image */
+.ribbon-green {
+  background: linear-gradient(90deg, #28a745, #5cb85c);
+  --ribbon-fold: #19692c;
+}
+
+.ribbon-orange {
+  background: linear-gradient(90deg, #f39c12, #f8b739);
+  --ribbon-fold: #b87306;
+}
+
+.ribbon-blue {
+  background: linear-gradient(90deg, #0099e5, #29b6f6);
+  --ribbon-fold: #006699;
+}
+
+.ribbon-pink {
+  background: linear-gradient(90deg, #e91e63, #f06292);
+  --ribbon-fold: #9c1140;
+}
