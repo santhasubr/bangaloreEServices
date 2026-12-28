@@ -6,7 +6,19 @@ fetch("../Header")
     return response.text();
   })
   .then((data) => {
-    document.getElementById("header").innerHTML = data;
+    const headerEl = document.getElementById("header");
+    headerEl.innerHTML = data;
+
+    const toggler = headerEl.querySelector(".navbar-toggler");
+    const target = toggler?.getAttribute("data-target");
+    const menu = target ? document.querySelector(target) : null;
+
+    if (toggler && menu) {
+      toggler.addEventListener("click", () => {
+        const isOpen = menu.classList.toggle("show");
+        toggler.setAttribute("aria-expanded", String(isOpen));
+      });
+    }
   })
   .catch((error) => console.error(error));
 
