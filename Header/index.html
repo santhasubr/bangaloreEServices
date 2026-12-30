@@ -8,58 +8,33 @@
     "
   ></div>
 
-  <nav class="navbar navbar-expand-md navbar-light bg-white py-3">
-   <div class="container"> 
-
-    <!-- <div id="header"> -->
+  <nav class="navbar navbar-light bg-white py-2 py-md-3">
+    <div class="container d-flex flex-wrap align-items-center justify-content-between">
       <!-- Brand / Site Title -->
-        <i
-          class="fas fa-hands-helping text-success mr-2"
-          aria-hidden="true"
-        ></i>
+      <a class="navbar-brand d-flex align-items-center mb-0 mr-2" href="./index.html" data-nav="index.html">
+        <i class="fas fa-hands-helping text-success mr-2" aria-hidden="true"></i>
+        <span class="font-weight-bold">Bangalore Citizen Services</span>
+      </a>
 
-        <span>Bangalore Citizen Services</span>
+      <!-- Links (always visible on mobile & desktop) -->
+      <div class="d-flex align-items-center" id="header-links">
+        <a
+          class="nav-link font-weight-bold text-dark px-2 mr-1"
+          href="./index.html"
+          data-nav="index.html"
+        >
+          <i class="fas fa-home text-success mr-1" aria-hidden="true"></i>
+          Home
+        </a>
 
-      <!-- Mobile Hamburger Toggle -->
-      <button
-        class="navbar-toggler border-0"
-        type="button"
-        data-toggle="collapse"
-        data-target="#mainNavbar"
-        aria-controls="mainNavbar"
-        aria-expanded="false"
-        aria-label="Toggle navigation"
-      >
-        <span class="navbar-toggler-icon"></span>
-      </button>
-
-      <!-- Navigation Links -->
-      <div class="collapse navbar-collapse" id="mainNavbar">
-        <ul class="navbar-nav ml-auto align-items-md-center">
-          <!-- Home -->
-          <li class="nav-item mr-md-3">
-            <a
-              class="nav-link font-weight-bold text-dark"
-              data-nav="./" 
-              >
-            <!--  href -->
-              <i class="fas fa-home text-success mr-1" aria-hidden="true"></i>
-              Home
-            </a>
-          </li>
-
-          <!-- Contact Us -->
-          <li class="nav-item mt-2 mt-md-0">
-            <a
-              class="btn btn-primary rounded-pill px-4"
-              data-nav="/Contact_us"
-              href="./Contact_us"
-            >
-              <i class="fas fa-envelope mr-1" aria-hidden="true"></i>
-              Contact Us
-            </a>
-          </li>
-        </ul>
+        <a
+          class="btn btn-primary btn-sm rounded-pill px-3"
+          href="./Contact_us/index.html"
+          data-nav="Contact_us/index.html"
+        >
+          <i class="fas fa-envelope mr-1" aria-hidden="true"></i>
+          Contact Us
+        </a>
       </div>
     </div>
   </nav>
