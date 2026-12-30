@@ -73,8 +73,8 @@ function loadPart(relativePath, targetId, { rewriteLinks = false } = {}) {
 
 // Load shared sections
 // loadPart("Header", "header", { rewriteLinks: true });
- loadPart(headerPath, "header", {
-    rewriteLinks: headerPath === "Header/header.html",
+  loadPart(headerPath, "header", {
+    rewriteLinks: headerPath === "Header/index.html",
   });
 loadPart("Container", "container");
 loadPart("Footer", "footer");
