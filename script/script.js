@@ -73,9 +73,20 @@ function loadPart(relativePath, targetId, { rewriteLinks = false } = {}) {
 
 // Load shared sections
 // loadPart("Header", "header", { rewriteLinks: true });
+//   loadPart(headerPath, "header", {
+//     rewriteLinks: headerPath === "Header/index.html",
+//   });
+// loadPart("Container", "container");
+// loadPart("Footer", "footer");
+
+document.addEventListener("DOMContentLoaded", () => {
+  const headerEl = document.getElementById("header");
+  const headerPath = headerEl?.dataset.header || "Header/index.html";
+
   loadPart(headerPath, "header", {
     rewriteLinks: headerPath === "Header/index.html",
   });
-loadPart("Container", "container");
-loadPart("Footer", "footer");
+  loadPart("Container/index.html", "container");
+  loadPart("Footer/index.html", "footer");
+});
 
