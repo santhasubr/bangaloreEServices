@@ -1,0 +1,6 @@
+@media (max-width: 575.98px) {
+  .hero-subtitle {
+    font-size: 1.05rem; /* ~17px on mobile only */
+    line-height: 1.5;
+  }
+}
